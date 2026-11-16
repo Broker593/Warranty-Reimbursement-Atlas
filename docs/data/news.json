@@ -105,6 +105,26 @@
    "week_of": "2026-11-02",
    "check_date": "2026-11-02",
    "items": []
+  },
+  {
+   "week_of": "2026-11-16",
+   "check_date": "2026-11-16",
+   "items": [
+    {
+     "kind": "commentary",
+     "date": "2026-11-11",
+     "title": "NJ Warranty Pay Law: Expect Pushback, Make the Case",
+     "publisher": "Dealership Attorney blog (author at ArentFox Schiff LLP; views stated as the author's own)",
+     "url": "https://dealershipattorney.com/nj-warranty-reimbursement-law-s3309/",
+     "source_type": "law-firm attorney blog (dealer-side)",
+     "states": [
+      "NJ"
+     ],
+     "topic": "Explainer on New Jersey's rewritten warranty pay law (S3309, P.L.2025, c.140, effective 4/1/2026). Dealers set the rate from 100 sequential customer-paid repair orders or 90 days of them, whichever is less, within 180 days, and a declared rate takes effect 30 days later. Claims are approved or denied within 30 days. Audits are limited to 12 months, with a fraud exception. Written chargeback notice is due within 30 days of the audit, and a chargeback is stayed if the dealer sues within 30 days of final notice. The post cites a state business-association estimate of about $348 million a year in added manufacturer cost, which it says isn't tied to a published study. It also notes pending A3530 has had no action since January.",
+     "why_it_matters": "Dealers in New Jersey are being coached to file retail-rate and time-guide submissions and to expect manufacturer challenges. Audit teams should expect more NJ submissions and keep chargeback notices inside the 30-day post-audit window. This is commentary, not law; the atlas's NJ record rests on the enrolled act.",
+     "perspective": "dealer-side"
+    }
+   ]
   }
  ],
  "limits": {
