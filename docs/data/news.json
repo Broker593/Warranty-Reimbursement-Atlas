@@ -125,6 +125,26 @@
      "perspective": "dealer-side"
     }
    ]
+  },
+  {
+   "week_of": "2026-11-23",
+   "check_date": "2026-11-23",
+   "items": [
+    {
+     "kind": "law",
+     "date": "2026-11-23",
+     "title": "Four automakers sue New Jersey in federal court over its warranty and recall pay law",
+     "publisher": "CBT News",
+     "url": "https://www.cbtnews.com/automakers-sue-new-jersey",
+     "source_type": "trade press report of a filed complaint (complaint not read; no court decision)",
+     "states": [
+      "NJ"
+     ],
+     "topic": "Four automakers filed suit on 11/20/2026 in federal court in Trenton to block the Motor Vehicle Open Recall Notice and Fair Compensation Act (P.L.2025, c.140, effective 4/1/2026). As reported, the complaint raises Commerce Clause, Takings Clause and New Jersey constitutional claims and alleges conflict with federal recall rules. It targets repair-order-sample labor time, which it says pays for more hours than technicians work, and marked-up parts pricing. Plaintiffs estimate the law shifts more than $375 million a year to dealers. The state dealer association, also a defendant, expects to prevail; the Attorney General's office declined comment. An Automotive News report (paywalled; headline only used) covers the same filing.",
+     "why_it_matters": "The New Jersey law stays in force unless a court enjoins it, so the atlas's NJ record is unchanged and audit teams should keep following its rate, claim and chargeback deadlines. Watch the docket for a preliminary-injunction motion or ruling, which could pause parts of the law.",
+     "perspective": "neutral"
+    }
+   ]
   }
  ],
  "limits": {
