@@ -988,6 +988,87 @@
     "No November Warranty Week issue found (latest indexed is October)."
    ],
    "method": "Re-checked pending items on official sites (PA, NY; IL and NJ unavailable). Read MA S2998 text on malegislature.gov. Ran targeted web searches across states and the listed news sources. No audit-fields, key-facts or procedure data changed."
+  },
+  {
+   "check_date": "2026-11-30",
+   "type": "weekly",
+   "run_by": "Claude (scheduled)",
+   "headline": "0 enacted changes, 5 pending bills unchanged, 0 law-data updates",
+   "summary": "No enacted changes or adopted agency rules found. All five pending bills show no new action; PA SB 1182 sits in House Commerce on the last day of Pennsylvania's session and should die tonight. NJ A3530 was confirmed on the official site this week. The federal suit against New Jersey's warranty pay law has no reported injunction motion or ruling yet, so the NJ record is unchanged. No news items this week.",
+   "items": [
+    {
+     "category": "pending",
+     "state": "PA",
+     "bill": "SB 1182 (2025-26), PN 1866",
+     "effective": null,
+     "status": "Re-checked on palegis.us 2026-11-30 (page generated 07:06 AM): last action still 'In the House Referred to COMMERCE, July 1, 2026'. The 2025-26 session ends 11/30/2026. Not law.",
+     "last_action_date": "2026-07-01",
+     "summary_short": "No House action since 7/1; session ends today, so the bill dies unless the House acts.",
+     "summary": "No recorded action since 07/01/2026. Session ends 11/30/2026; next week's check should confirm it died and move it to dead_or_stalled.",
+     "source_url": "https://www.palegis.us/legislation/bills/2025/sb1182",
+     "atlas_impact": "Watch only, unchanged."
+    },
+    {
+     "category": "pending",
+     "state": "NY",
+     "bill": "A8773 (Magnarelli) / S8360 (Cooney), 2025-26",
+     "effective": null,
+     "status": "Re-checked on nyassembly.gov 2026-11-30: passed Assembly 06/01/2026, referred to Senate Rules; no Senate action since.",
+     "last_action_date": "2026-06-01",
+     "summary_short": "No Senate action since referral; still pending.",
+     "summary": "No change since baseline. Bills die 12/31/2026.",
+     "source_url": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=A08773&term=2025&Summary=Y&Actions=Y",
+     "atlas_impact": "Watch only, unchanged."
+    },
+    {
+     "category": "pending",
+     "state": "IL",
+     "bill": "SB1939 (104th GA), as amended by Senate Floor Amendments 1-2",
+     "effective": null,
+     "status": "Official bill-status pages (ilga.gov BillStatus and the ftp HTML mirror) returned HTTP 503 again on 2026-11-30; searches found no new action. Prior status carried forward. Not law.",
+     "last_action_date": "2026-03-20",
+     "summary_short": "No House action since Rules re-assignment; still pending.",
+     "summary": "No change since baseline. Could move in the Nov/Dec 2026 veto or lame-duck session.",
+     "source_url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=1939&GAID=18&DocTypeID=SB&SessionID=114",
+     "atlas_impact": "Watch only, unchanged."
+    },
+    {
+     "category": "pending",
+     "state": "NJ",
+     "bill": "A3530 (222nd Legislature, 2026-27), Greenwald",
+     "effective": null,
+     "status": "Re-checked on the official njleg.state.nj.us bill-history API 2026-11-30: only action is 'Introduced, Referred to Assembly Regulated Professions Committee' (1/13/2026). Not law.",
+     "last_action_date": "2026-01-13",
+     "summary_short": "Franchise-law rewrite; would start NJ's 12-month audit window at claim receipt, not payment.",
+     "summary": "Revises the Franchise Practices Act, including § 56:10-15 (bill § 6). Its audit limit reads: \"A motor vehicle franchisor shall not audit a claim after the expiration of 12 months following [ payment ] receipt of the claim unless the motor vehicle franchisor has reasonable grounds to believe that the claim was fraudulent\" (bracketed text deleted). It also allows limited franchisor direct sales of zero-emission vehicles.",
+     "source_url": "https://pub.njleg.state.nj.us/Bills/2026/A4000/3530_I1.HTM",
+     "atlas_impact": "Watch only. If enacted, NJ's chargeback lookback would run from claim receipt instead of payment."
+    },
+    {
+     "category": "pending",
+     "state": "MA",
+     "bill": "S2998 (194th General Court, 2025-26), new draft of S201",
+     "effective": null,
+     "status": "Re-checked on malegislature.gov 2026-11-30: still in Senate Ways and Means since 03/26/2026; no later action. Not law.",
+     "last_action_date": "2026-03-26",
+     "summary_short": "Dealer-law rewrite; would add pre-suit mediation for warranty chargebacks and bar cost-recovery surcharges.",
+     "summary": "Bill § 4 adds c.93B § 9A, requiring mediation before court for adverse warranty determinations, time-allowance disputes and chargebacks under § 9(d). A party \"shall serve a demand for mediation not later than sixty days after the dealer’s receipt of the manufacturer’s or distributor’s adverse determination\" (§ 9A). Bill § 2 bars recovering warranty parts and labor costs \"pursuant to a surcharge or other assessment stated on the vehicle invoice\" (§ 9(b)).",
+     "source_url": "https://malegislature.gov/Bills/194/S2998",
+     "atlas_impact": "Watch only. If enacted, MA chargeback disputes would go through mediation first, within 60 days of the adverse determination."
+    }
+   ],
+   "site_changes": [
+    "news.json: added week of 2026-11-30 with no items (no qualifying news since 11/23)."
+   ],
+   "no_change_states": [],
+   "gaps": [
+    "ilga.gov (including the ftp status mirror) returned HTTP 503, so IL SB1939 rests on prior status.",
+    "The NJ lawsuit docket number and complaint were still not located (CourtListener search needs authentication); no motion or ruling found in press. Not added to cases.json.",
+    "Texas 90th Legislature prefiling (opened 11/9/2026) was searched but no Chapter 2301 warranty bill was found; capitol.texas.gov prefiled list not swept directly.",
+    "Web search is not a full 50-state official-site sweep.",
+    "No November Warranty Week issue found (latest indexed is October)."
+   ],
+   "method": "Re-checked pending items on official sites (PA palegis.us, NY nyassembly.gov, NJ njleg bill-history API, MA malegislature.gov; IL unavailable). Ran targeted web searches across states, the NJ litigation, 2027 prefiling and the listed news sources for 11/23-11/30. Only coverage found of the NJ suit repeated last week's item. No audit-fields, key-facts or procedure data changed."
   }
  ]
 }
