@@ -155,6 +155,26 @@
    "week_of": "2026-12-07",
    "check_date": "2026-12-07",
    "items": []
+  },
+  {
+   "week_of": "2026-12-14",
+   "check_date": "2026-12-14",
+   "items": [
+    {
+     "kind": "commentary",
+     "date": "2026-12-07",
+     "title": "Automakers challenge New Jersey warranty law as dealers defend technician pay",
+     "publisher": "CBT News (interview with the president of the New Jersey Coalition of Automotive Retailers)",
+     "url": "https://www.cbtnews.com/new-jersey-warranty-law",
+     "source_type": "trade press interview (dealer association view; no court filing or decision)",
+     "states": [
+      "NJ"
+     ],
+     "topic": "The NJ dealer association president, a defendant in the federal suit filed 11/20/2026, says the law (effective 4/1/2026) answers dealer complaints about parts pricing, denied labor-rate increases and time guides that underpay actual technician time. She points to the 100-sequential-customer-pay-repair-order basis for labor pay, says the goal is technician pay rather than a dealer windfall, and says other state associations are watching the case. The article reports no hearing, injunction motion or ruling.",
+     "why_it_matters": "Signals the dealer-side defense in the NJ case and that other state associations may model bills on its outcome. The NJ law stays in force, so audit teams should keep applying its rate, time and chargeback rules while watching the docket.",
+     "perspective": "dealer-side"
+    }
+   ]
   }
  ],
  "limits": {
