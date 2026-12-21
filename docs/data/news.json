@@ -175,6 +175,26 @@
      "perspective": "dealer-side"
     }
    ]
+  },
+  {
+   "week_of": "2026-12-21",
+   "check_date": "2026-12-21",
+   "items": [
+    {
+     "kind": "commentary",
+     "date": "2026-12-15",
+     "title": "'Twas the Season for Litigation: Manufacturers Take On New Jersey's Dealer Compensation Law",
+     "publisher": "Troutman Pepper Locke (Moving the Metal podcast)",
+     "url": "https://www.troutman.com/insights/twas-the-season-for-litigation-manufacturers-take-on-new-jerseys-dealer-compensation-law/",
+     "source_type": "law-firm podcast with AI-generated transcript (analysis of the complaint; no court filing or decision read)",
+     "states": [
+      "NJ"
+     ],
+     "topic": "Two consumer-finance attorneys walk through the federal complaint four vehicle manufacturers filed against New Jersey's 2025 dealer compensation law. They describe six counts (Contracts Clause, takings, Commerce Clause, due process, state constitution, federal Safety Act preemption of the recall provisions) and a facial challenge arguing the provisions are not severable, which would revive the prior reasonableness standard. As described, the complaint cites a claimed transfer above $375 million a year and dealer rate submissions up to $397 an hour with multipliers up to 3.58. They report no motion, hearing or ruling so far.",
+     "why_it_matters": "Lays out the legal theories that will decide whether NJ's rate, multiplier and parts-markup rules survive, and the reported submission figures show the range audit teams may see. Until a court rules, the law stays in force and NJ claims should still be reviewed under it.",
+     "perspective": "neutral"
+    }
+   ]
   }
  ],
  "limits": {
